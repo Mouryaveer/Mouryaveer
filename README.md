@@ -88,18 +88,7 @@ My work centers on the cutting edge of **Agentic AI**, developing multi-agent ar
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-## 📜 Licenses & Certifications
 
-| Certification | Issuer | Date |
-| :--- | :--- | :--- |
-| **AI Deployment & Automation** | EduSkills Academy | Jun 2026 |
-| **Azure AI Fundamentals** | Microsoft | Apr 2026 |
-| **Generative AI Foundations** | AWS | Dec 2025 |
-| **OCI Foundations Associate** | Oracle | Oct 2025 |
-| **Connecting Cloud Networks** | Google Cloud | Sep 2025 |
-| **AI-ML Virtual Internship** | AICTE / Google | Jul 2025 |
-| **Cloud Computing** | NPTEL | Jan 2025 |
-| **Python Full Stack Development** | EduSkills | Dec 2024 |
 
 ## 🚀 Featured Projects
 
